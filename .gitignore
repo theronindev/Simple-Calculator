@@ -1,0 +1,21 @@
+# Built artifacts
+*.iml
+build/
+/captures
+.externalNativeBuild
+
+# Gradle cache & local config
+.gradle/
+local.properties
+
+# Android Studio / IntelliJ IDEA
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+
+# Keystore files (keep private!)
+*.jks
+*.keystore
